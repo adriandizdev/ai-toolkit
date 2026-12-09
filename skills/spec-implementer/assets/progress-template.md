@@ -2,27 +2,23 @@
 
 | Campo | Valor |
 |---|---|
-| **Estado** | En curso · Detenido · Parcial · Completado |
-| **Plan** | `specs/REQ-NNN-slug/plan.md` |
+| **Estado** | En curso · Detenido · Parcial · Completado · Obsoleto |
+| **Tareas** | `specs/REQ-NNN-slug/tasks.md` (spec versión X.Y) |
+| **Rama** | `[rama]` |
 | **Inicio** | AAAA-MM-DD |
-| **Iteraciones** | 0 / 15 |
 
-## Tests congelados
+## Tareas
 
-- [archivo de test]
+| Tarea | Verificación | Estado |
+|---|---|---|
+| T-01 | CA | Pendiente · Hecha · Hecha · pendiente de comprobación manual · Saltada |
 
 ## Iteraciones
 
-| # | Fase | Lote | Intento | Pasan | Fallan | Resumen |
-|---|---|---|---|---|---|---|
-| 0 | rojo | — | 1 | — | CA-01…CA-NN | Tests escritos; todos fallan por falta de implementación. |
+| # | Tarea | Intento | Pasan | Fallan | Resumen |
+|---|---|---|---|---|---|
+| 1 | T-01 | 1 | CA-01 | CA-02 | CA-02 no considera los préstamos devueltos. |
 
 ## Incidencias
 
-- [Cambios en tests aprobados, infracciones revertidas, límites ampliados, lotes saltados.]
-
-## Trazabilidad final
-
-| Elemento | CA | Test | Estado |
-|---|---|---|---|
-| RF-01 | CA-01 | `…` | ✅ |
+- [Intentos ampliados, pistas del usuario, tareas saltadas.]

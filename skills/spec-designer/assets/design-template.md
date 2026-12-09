@@ -1,4 +1,4 @@
-# plan.md: REQ-NNN - [Nombre del Requisito]
+# design.md: REQ-NNN - [Nombre del Requisito]
 
 | Campo | Valor |
 |---|---|
@@ -9,7 +9,7 @@
 ## 1. Stack detectado
 
 - **Lenguaje / runtime**: [p. ej. Node 22, Python 3.12]
-- **Framework de tests**: [existente o propuesto]
+- **Framework de tests**: [existente, propuesto o "ninguno" si el usuario no quiere tests automáticos]
 - **Comando de tests**: `[comando para ejecutar la suite completa]`
 - **Comando de tests por CA** *(opcional)*: `[comando para filtrar por nombre, p. ej. -t "CA-03"]`
 - **Dependencias nuevas**: [lista o "ninguna"]
@@ -18,22 +18,16 @@
 
 [2–5 líneas: dónde vive la funcionalidad, qué módulos se reutilizan y qué convenciones del proyecto se siguen.]
 
-## 3. Matriz de trazabilidad
+## 3. Decisiones de diseño
 
-| CA | Cubre | Test (archivo › nombre) | Archivos de implementación | Lote |
-|---|---|---|---|---|
-| CA-01 | RF-01, RF-03 | `tests/x.test.ts › CA-01 …` | `src/…` | L1 |
+- **D-01**: [decisión] — **Motivo**: [por qué esta y no otra]. **Afecta a**: [RF/RN/CB/RNF]
 
-**Elementos sin CA** *(si hay alguno)*: [ID y motivo, p. ej. un RNF que solo se puede verificar a mano.]
+## 4. Interfaz pública
 
-## 4. Lotes
-
-Ordenados por dependencia: primero el núcleo y después los casos borde.
-
-- **L1** — CA-01, CA-02: [qué se construye]
-- **L2** — CA-03: [qué se construye]
+[Cómo se usa la funcionalidad desde fuera: funciones, módulos, pantallas, comandos o endpoints. Es lo que usarán los tests de los CA.]
 
 ## 5. Supuestos y riesgos
 
 - **Supuestos aplicados**: [SUP de la spec y PA aceptadas como supuestos]
-- **Riesgos**: [p. ej. dependencia del reloj del sistema → se inyectará una fecha controlable en los tests]
+- **Riesgos de testabilidad**: [p. ej. dependencia del reloj del sistema → se inyectará una fecha controlable en los tests]
+- **Otros riesgos**: [p. ej. migración de datos existentes]

@@ -126,6 +126,7 @@ Las specs de las partes que todavía no se han entrevistado solo pasan las compr
    - Si responde que sí y no quedan preguntas abiertas → cambia el estado a `Cerrado`. Es un ajuste de la misma sesión, así que no sube la versión.
    - Si pide cambios → aplícalos, repite el control de calidad y vuelve a preguntar.
    - Si quedan preguntas abiertas → la spec se queda en `Borrador`; recuérdale cuáles faltan por resolver.
+3. Sugiere el siguiente paso de la fase de definición: `/spec-designer REQ-NNN`, que genera el diseño preliminar y las tareas. En modo actualización con un cambio mayor, avisa de que el diseño y las tareas existentes quedan desfasados y hay que rehacerlos.
 
 ---
 
